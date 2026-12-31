@@ -5,7 +5,7 @@
 <h3 align="center">Android & Full Stack Software Engineer</h3>
 
 <p align="center">
-Software Engineer with 2.5+ years of experience building scalable mobile applications and backend systems.
+Software Engineer with 3+ years of experience building scalable mobile applications and backend systems.
 </p>
 
 ---
